@@ -1,0 +1,7 @@
+If LLMs were used, this file must contain:
+- The exact prompts you used
+- The responses you received
+- A brief note about what you did with the information.
+This enables instructors to verify that tool use followed course policy.
+------------------------------------------
+

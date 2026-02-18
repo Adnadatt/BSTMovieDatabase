@@ -1,0 +1,21 @@
+Reflection Questions
+
+1. Describe your experience/confidence in completing this project in 2-3 sentences.
+This was one of the more challenging programs I completed because I really struggled with writing good tester methods.
+It was also confusing writing some of the recursive methods such as the remove movie method.
+
+2. What was the most challenging part of completing this program?
+Making sure that my tester methods were comprehensive and that they checked all of the requirements. I got confused
+with the tests at the bottom (the ones you get when you hit submit) because I spent a good amount of time thinking
+that my issues were because of my methods, not my testers.
+
+3. What is your opinion on the use of interfaces in this program (Comparable and Iterable/Iterator)?
+   Could the program have been implemented equivalently without them? How did they help (or not)?
+   Using comparable reduced the amount of tedious, repetitive code we would have needed to write if we didn't use it. Therefore,
+   I think that it was very helpful to use them, although the program could have still been written if we didn't use them.
+
+4. What are the advantages of using a BST to store movie data instead of (say) a sorted list? What
+   are the disadvantages?
+   Using a BST makes adding and removing nodes more efficient compared to a sorted list because your data is already sorted
+   into branches so usually you only need to handle half the list. Also, you would on average make less swaps when adding and
+   removing elements.
